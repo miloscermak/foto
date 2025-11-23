@@ -2,7 +2,25 @@
 
 Jednoduchá aplikace pro optimalizaci velkých obrázků (JPG/PNG) na webovou velikost (~300 KB).
 
-## Funkce
+## 🌐 Webová Aplikace (Doporučeno)
+
+**Vyzkoušejte online bez instalace:**
+👉 **[https://miloscermak.github.io/foto](https://miloscermak.github.io/foto)** 👈
+
+### Funkce webové verze:
+- ✅ Drag & drop rozhraní
+- ✅ Optimalizace probíhá ve vašem prohlížeči (soubory nikam neputují!)
+- ✅ Hromadné zpracování obrázků
+- ✅ Nastavitelná cílová velikost a rozměry
+- ✅ Stažení ZIP archivu se všemi optimalizovanými obrázky
+- ✅ Náhled před/po optimalizaci
+- ✅ Funguje offline (PWA)
+
+---
+
+## 🐍 Python CLI Verze
+
+### Funkce
 
 - ✅ Optimalizace JPG a PNG obrázků
 - ✅ Automatická komprese s cílovou velikostí ~300 KB
@@ -11,11 +29,11 @@ Jednoduchá aplikace pro optimalizaci velkých obrázků (JPG/PNG) na webovou ve
 - ✅ Zachování poměru stran
 - ✅ Automatická konverze RGBA → RGB pro JPEG
 
-## Instalace
+### Instalace
 
-### 1. Nainstalujte Python 3.7+
+#### 1. Nainstalujte Python 3.7+
 
-### 2. Nainstalujte závislosti
+#### 2. Nainstalujte závislosti
 
 ```bash
 pip install -r requirements.txt
@@ -27,9 +45,9 @@ Nebo přímo:
 pip install Pillow
 ```
 
-## Použití
+### Použití CLI
 
-### Optimalizace jednoho obrázku
+#### Optimalizace jednoho obrázku
 
 ```bash
 python optimize_images.py image.jpg
@@ -37,13 +55,13 @@ python optimize_images.py image.jpg
 
 Vytvoří optimalizovaný soubor `image_optimized.jpg` ve stejné složce.
 
-### Optimalizace s vlastní výstupní cestou
+#### Optimalizace s vlastní výstupní cestou
 
 ```bash
 python optimize_images.py image.jpg -o output.jpg
 ```
 
-### Optimalizace s vlastní cílovou velikostí
+#### Optimalizace s vlastní cílovou velikostí
 
 ```bash
 python optimize_images.py image.jpg -s 500
@@ -51,7 +69,7 @@ python optimize_images.py image.jpg -s 500
 
 Optimalizuje na ~500 KB místo výchozích 300 KB.
 
-### Hromadné zpracování celé složky
+#### Hromadné zpracování celé složky
 
 ```bash
 python optimize_images.py -d /cesta/ke/slozce
@@ -59,15 +77,15 @@ python optimize_images.py -d /cesta/ke/slozce
 
 Vytvoří podsložku `optimized` s optimalizovanými obrázky.
 
-### Hromadné zpracování s vlastním výstupem
+#### Hromadné zpracování s vlastním výstupem
 
 ```bash
 python optimize_images.py -d /cesta/ke/vstupni/slozce -o /cesta/k/vystupni/slozce
 ```
 
-## Příklady
+### Příklady použití CLI
 
-### Příklad 1: Optimalizace fotografie z fotoaparátu
+#### Příklad 1: Optimalizace fotografie z fotoaparátu
 
 ```bash
 python optimize_images.py DSC_1234.JPG
@@ -82,7 +100,7 @@ Optimizing: DSC_1234.JPG
   Saved to: DSC_1234_optimized.JPG
 ```
 
-### Příklad 2: Zpracování celé složky s fotografiemi
+#### Příklad 2: Zpracování celé složky s fotografiemi
 
 ```bash
 python optimize_images.py -d ./photos
@@ -107,13 +125,17 @@ Optimizing: photo2.png
 ...
 ```
 
-### Příklad 3: Vlastní cílová velikost pro sociální sítě
+#### Příklad 3: Vlastní cílová velikost pro sociální sítě
 
 ```bash
 python optimize_images.py image.png -s 150 -o social_media.jpg
 ```
 
-## Jak to funguje
+---
+
+## 🔧 Technické Detaily
+
+### Jak to funguje
 
 1. **Načtení obrázku** - Otevře obrázek pomocí Pillow
 2. **Konverze formátu** - Převede RGBA na RGB pokud je potřeba
